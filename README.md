@@ -7,10 +7,12 @@ This Python model of how temperature and irradiance affect a solar cell's power 
 
 
 ## Results (1000 W/m²)
-| Temperature | Max power |
-|---|---|
-| 25 °C | 0.0182 W |
-| 50 °C | 0.0164 W |
+| Temperature | Voltage at max power | Max power |
+|---|---|---|
+| 0  °C | 0.61 V | 0.0200 W |
+| 25 °C | 0.56 V | 0.0182 W |
+| 50 °C | 0.51 V | 0.0164 W |
+| 70 °C | 0.47 V | 0.0150 W |
 
 ## How it works
 
