@@ -1,2 +1,23 @@
 # Photovoltaic_cell_simulation
-Solar energy is one of the strongest contenders to replace fossil fuels and this is due to its lower cost and infinite scalability. In this project I decided to dive into solar panels which are a collection of photovoltaic cells, specifically I wanted to explore the different parameters that influence their productivity using Python.  
+Solar energy is one of the strongest contenders to replace fossil fuels and this is due to its lower cost and infinite scalability. In this project I decided to dive into solar panels which are a collection of photovoltaic cells, specifically I wanted to explore the different parameters that influence their productivity using Python.
+This Python model of how temperature and irradiance affect a solar cell's power output, using the single-diode equivalent circuit.
+
+![I-V and P-V curves]<img width="2800" height="1200" alt="courbes_IV_PV" src="https://github.com/user-attachments/assets/61768894-f33b-4581-86ce-8fce448ab078" />
+
+
+## Results (1000 W/m²)
+| Temperature | Max power |
+|---|---|
+| 25 °C | 0.0182 W |
+| 50 °C | 0.0164 W |
+
+## How it works
+
+
+## Run it
+pip install -r requirements.txt
+python solar_cell_simulation.py
+
+## Limitations and next steps
+- Simulation only, with assumed cell parameters and a 1 cm² area
+- Next: implement MPPT
